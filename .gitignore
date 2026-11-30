@@ -1,0 +1,40 @@
+# Environnements virtuels
+.venv/
+venv/
+env/
+ENV/
+
+# Fichiers Python compilés et caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Variables d'environnement et secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Éditeurs et IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Fichiers système (Windows / macOS)
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs, builds et archives
+*.log
+*.zip
+build/
+dist/
