@@ -7,6 +7,7 @@
 ## 📋 Table des matières
 
 - [Description du projet](#-description-du-projet)
+- [Aperçu du simulateur](#aperçu-du-simulateur)
 - [Architecture du dépôt](#-architecture-du-dépôt)
 - [Pipeline Data Mining & Performances](#-pipeline-data-mining--performances)
 - [Prérequis & Dépendances](#-prérequis--dépendances)
@@ -30,6 +31,18 @@ L'originalité de **CinePulse-Miner** repose sur une contrainte stricte de **pr�
 1. **Régression Linéaire** (`LinearRegression`) pour prédire les recettes mondiales en échelle logarithmique (`log1p(revenue)`), reconverties en dollars via `expm1`.
 2. **Régression Logistique** (`LogisticRegression`) pour classifier la rentabilité commerciale (`is_profitable = 1` si `revenue > 2 × budget`, sinon `0`).
 3. **Extraction de règles d'association (Apriori)** sur les profils discrétisés (`Budget`, `Popularity`, multi-genres) afin d'expliquer quelles combinaisons mènent historiquement à un succès (`Profitable_Yes`) ou à un échec (`Profitable_No`).
+
+---
+
+## Aperçu du simulateur
+
+### Paramètres de simulation
+
+![Formulaire du simulateur avec le budget de production, la durée prévue, l’indice d’attente du public et les genres du film](images/image1.png)
+
+### Résultats de simulation
+
+![Résultats affichant les recettes mondiales estimées, le verdict de rentabilité et les règles d’association Apriori](images/image2.png)
 
 ---
 
